@@ -1,0 +1,419 @@
+body {
+    background-color: #e6f0ff; 
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0;
+    padding: 0;
+    color: #1a1a1a;
+}
+
+.botton {
+    text-align: center;
+    font-size: 20px;
+    padding: 20px;
+    background-color: #cce0ff; 
+    border-bottom: 1px solid #b3d1ff;
+}
+
+.botton a {
+    text-decoration: none;
+    color: #1a3f8f;
+    margin: 0 10px;
+    transition: color 0.3s;
+    font-weight: 500;
+}
+
+.botton a:hover {
+    color: #005fcc;
+}
+
+.header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px 20px;
+    background-color: #fff;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.header-left {
+    display: flex;
+    align-items: center;
+}
+
+.logo {
+    width: 60px;
+    height: auto;
+}
+
+.site-title {
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    font-size: 24px;
+    font-weight: bold;
+    color: #1a3f8f;
+}
+
+.header-right {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.header-right a {
+    text-decoration: none;
+    color: #1a3f8f;
+    font-size: 18px;
+    transition: color 0.3s;
+}
+
+.header-right a:hover {
+    color: #005fcc;
+}
+
+.projects, .contactlist {
+    text-align: center;
+    font-size: 20px;
+}
+
+.iintro {
+    font-size: 18px;
+    max-width: 800px;
+    margin: 0 auto 50px;
+    line-height: 1.5;
+    color: #1a3f8f;
+}
+
+.work, .calcu, .ani, .pers, .past, .project-button a, .btn-primary {
+    display: inline-block;
+    padding: 12px 28px;
+    background: #1a3f8f;
+    color: #fff;
+    text-decoration: none;
+    border-radius: 10px;
+    font-size: 18px;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+.work:hover, .calcu:hover, .ani:hover, .pers:hover, .past:hover, .project-button a:hover, .btn-primary:hover {
+    background: #005fcc;
+}
+
+.websitesexample {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 60px;
+    padding: 20px;
+}
+
+.personall, .animeitem, .calculator {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    padding: 20px;
+    width: 100%;
+    max-width: 750px;
+    box-sizing: border-box;
+}
+
+.perso, .anii, .calcuu, .past {
+    width: 100%;
+    max-width: 650px;
+    height: auto;
+    border-radius: 40px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.15);
+    margin-bottom: 15px;
+}
+
+.personalweb, .animetitle, .project-title {
+    font-size: 28px;
+    font-weight: bold;
+    margin-bottom: 10px;
+    color: #1a3f8f;
+}
+
+.projdescrip, .animedescription, .calcup {
+    font-size: 18px;
+    line-height: 1.5;
+    margin-bottom: 15px;
+    color: #1a3f8f;
+}
+
+.calcubotton {
+    margin-top: 10px;
+}
+
+
+.me {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 50px;
+    gap: 40px;
+    flex-wrap: wrap;
+    color: #1a3f8f; 
+    font-size: 18px;
+}
+
+.intro {
+    width: 600px; 
+}
+
+.me-image {
+    flex: 1; 
+    display: flex;
+    justify-content: flex-end; 
+}
+.me-image img {
+    max-width: 100%;
+    width: 650px;    
+    height: auto;
+    border-radius: 100px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+    object-fit: cover;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.me-image img:hover, .perso:hover, .anii:hover, .calcuu:hover {
+    transform: scale(1.05);
+    box-shadow: 0 12px 25px rgba(0,0,0,0.25);
+}
+
+
+.contacts {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 40px;
+    justify-content: center;
+    padding: 40px 20px;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.contactlist, .form {
+    width: 400px; 
+    background: #ffffff;
+    padding: 25px 30px;
+    border-radius: 15px;
+    box-shadow: 0 8px 28px rgba(0,0,0,0.08);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.contactlist:hover, .form:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 14px 34px rgba(0,0,0,0.12);
+}
+
+.contactlist h2, .form h3 {
+    color: #1a3f8f;
+    margin-bottom: 15px;
+}
+
+.contactlist p, .form p {
+    color: #555;
+    line-height: 1.6;
+    margin-bottom: 10px;
+}
+
+form label {
+    display: block;
+    margin-top: 12px;
+    margin-bottom: 5px;
+    font-weight: 600;
+    color: #333;
+}
+
+form input, form textarea {
+    width: 100%;
+    padding: 10px 12px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    margin-bottom: 12px;
+    font-size: 14px;
+    transition: 0.2s ease;
+}
+
+form input:focus, form textarea:focus {
+    border-color: #1a3f8f;
+    outline: none;
+}
+
+button.btn-primary {
+    background: #1a3f8f;
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    font-weight: 600;
+    transition: 0.25s ease;
+}
+
+button.btn-primary:hover {
+    background: #005fcc;
+    transform: translateY(-3px);
+    box-shadow: 0 6px 18px rgba(0,95,204,0.45);
+}
+
+
+.about-hero {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 40px;
+    padding: 60px 20px;
+    max-width: 1200px;
+    margin: 30px auto;
+    background-color: #cce0ff; 
+    border-radius: 20px;
+}
+
+.about-text {
+    width: 500px;
+}
+
+.about-text h1 {
+    font-size: 36px;
+    margin-bottom: 20px;
+    color: #1a3f8f;
+}
+
+.highlight {
+    color: #005fcc;
+}
+
+.about-text p {
+    font-size: 18px;
+    line-height: 1.6;
+    margin-bottom: 20px;
+    color: #1a3f8f;
+}
+
+.hero-buttons {
+    display: flex;
+    gap: 15px;
+}
+
+.btn-secondary {
+    padding: 12px 28px;
+    background-color: #fff;
+    color: #1a3f8f;
+    border: 2px solid #1a3f8f;
+    border-radius: 10px;
+    font-size: 18px;
+    font-weight: 500;
+    text-align: center;
+}
+
+.about-img {
+    width: 400px;
+    display: flex;
+    justify-content: center;
+}
+
+.about-img img {
+    width: 100%;
+    border-radius: 20px;
+}
+
+.example {
+    max-width: 900px;
+    margin: 50px auto;
+    padding: 20px;
+    text-align: center;
+    border-radius: 20px;
+    background-color: #cce0ff;
+}
+
+.example h2 {
+    font-size: 28px;
+    margin-bottom: 20px;
+    color: #1a3f8f;
+}
+
+.example p {
+    font-size: 18px;
+    line-height: 1.6;
+    color: #1a3f8f;
+}
+
+
+.hero {
+    max-width: 1200px;
+    margin: 50px auto;
+    padding: 20px;
+    text-align: center;
+}
+
+.hero h1 {
+    font-size: 36px;
+    margin-bottom: 20px;
+    color: #1a3f8f;
+}
+
+.hero .service {
+    font-size: 18px;
+    line-height: 1.6;
+    margin-bottom: 40px;
+}
+
+
+.web {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 30px;
+}
+
+.card {
+    width: 250px;
+    background-color: #cce0ff;
+    padding: 20px;
+    border-radius: 20px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    text-align: center;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 25px rgba(0,0,0,0.25);
+}
+
+.card h2 {
+    font-size: 22px;
+    margin-bottom: 15px;
+    color: #1a3f8f;
+}
+
+.card p {
+    font-size: 16px;
+    line-height: 1.5;
+    color: #1a3f8f;
+}
+
+.con {
+    margin-top: 40px;
+}
+
+.con .btn-primarycon {
+    padding: 12px 28px;
+    background-color: #1a3f8f;
+    color: #fff;
+    border-radius: 10px;
+    font-size: 18px;
+    font-weight: 500;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.con .btn-primarycon:hover {
+    background-color: #005fcc;
+}
+
+
+
+
